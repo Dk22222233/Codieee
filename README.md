@@ -1,13 +1,13 @@
 # Codieee
 
-**Codieee** is a Flutter-based mobile application created for hackathon participation.  
+**Codieee** is a Flutter-based web application created for hackathon participation.  
 It demonstrates interactive features, clean UI, and efficient Flutter development practices.
 
 ## 🚀 Features
 - Beautiful and responsive Flutter UI
 - Interactive user experience
 - Easily extendable for future enhancements
-- Lightweight and optimized for mobile performance
+- Lightweight and optimized for web performance
 
 ## 📂 Project Structure
 - `lib/` – Main Flutter code
