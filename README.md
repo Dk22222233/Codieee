@@ -1,16 +1,27 @@
-# codieee
+# Codieee
 
-A new Flutter project.
+**Codieee** is a Flutter-based mobile application created for hackathon participation.  
+It demonstrates interactive features, clean UI, and efficient Flutter development practices.
 
-## Getting Started
+## 🚀 Features
+- Beautiful and responsive Flutter UI
+- Interactive user experience
+- Easily extendable for future enhancements
+- Lightweight and optimized for mobile performance
 
-This project is a starting point for a Flutter application.
+## 📂 Project Structure
+- `lib/` – Main Flutter code
+- `assets/` – Images, icons, and other assets
+- `android/` – Android-specific configuration
+- `ios/` – iOS-specific configuration
+- `pubspec.yaml` – Project dependencies and settings
 
-A few resources to get you started if this is your first Flutter project:
+## 🛠️ Technologies
+- Flutter SDK
+- Dart programming language
+- State management (setState / custom logic)
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 📥 Installation
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/YourUsername/codieee.git
